@@ -1,4 +1,4 @@
-![Pixel art of Mount Fuji and a blue lake framed by pink cherry blossoms](https://raw.githubusercontent.com/tfatharvaa/tfatharvaa/a4eb8927157f7f99e27e6bf2ec99e7f3ff77aeca/profile-banner.png)
+![Pixel art of Mount Fuji and a blue lake framed by pink cherry blossoms](./mount-fuji-banner.png)
 
 # Atharva Garud
 
