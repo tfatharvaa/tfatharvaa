@@ -1,4 +1,4 @@
-![Abstract blue racing telemetry traces on an ivory grid](./profile-banner.png)
+![Pixel art of Mount Fuji and a blue lake framed by pink cherry blossoms](./profile-banner.png)
 
 # Atharva Garud
 
